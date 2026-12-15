@@ -16,11 +16,11 @@ Abierto a trabajo remoto y proyectos freelance · [LinkedIn](https://www.linkedi
 
 ### Cambio CDE · sistema para casas de cambio
 
-[![Pizarra de cotizaciones de Cambio CDE para la TV del local](https://raw.githubusercontent.com/williamzarza2003/cambio-cde/main/public/capturas/pantalla.webp)](https://cambio-cde-delta.vercel.app/acerca)
+[![Pizarra de cotizaciones de Cambio CDE para la TV del local](https://raw.githubusercontent.com/williamzarza2003/cambio-cde/main/public/capturas/pantalla.webp)](https://cambio-cde.pages.dev/acerca)
 
 Cotizaciones, compra y venta de divisas, caja con arqueo y una pizarra split-flap para la TV del local que se actualiza al instante con Supabase Realtime. La lógica de dinero vive en PostgreSQL, con triggers y Row Level Security.
 
-React · TypeScript · Supabase · Vercel — [Demo](https://cambio-cde-delta.vercel.app/acerca) · [Pantalla TV](https://cambio-cde-delta.vercel.app/pantalla) · [Código](https://github.com/williamzarza2003/cambio-cde)
+React · TypeScript · Supabase · Vercel — [Demo](https://cambio-cde.pages.dev/acerca) · [Pantalla TV](https://cambio-cde.pages.dev/pantalla) · [Código](https://github.com/williamzarza2003/cambio-cde)
 
 ### Kuarahy · landing publicitaria de producto
 
@@ -32,16 +32,16 @@ React · TypeScript · SVG · CSS — [Código](https://github.com/williamzarza2
 
 ### Nativa Café + reservas por Telegram
 
-[![Portada de Nativa Café con el ñandutí sobre tierra colorada](https://raw.githubusercontent.com/williamzarza2003/nativa-cafe/main/docs/capturas/portada-escritorio.webp)](https://nativa-cafe.vercel.app)
+[![Portada de Nativa Café con el ñandutí sobre tierra colorada](https://raw.githubusercontent.com/williamzarza2003/nativa-cafe/main/docs/capturas/portada-escritorio.webp)](https://nativa-cafe.pages.dev)
 
 Landing de una cafetería ficticia de Ciudad del Este con identidad paraguaya: un ñandutí que se teje al cargar, carta tipo pizarra y reservas con turnos. Cada reserva pasa por una función serverless que la valida y avisa por Telegram al instante; si está prendido, también la reenvía a un flujo de n8n.
 
-React · TypeScript · Vercel Functions · Telegram · n8n (opcional) — [Demo](https://nativa-cafe.vercel.app) · [Código del sitio](https://github.com/williamzarza2003/nativa-cafe) · [Flujo de n8n](https://github.com/williamzarza2003/reservas-n8n)
+React · TypeScript · Vercel Functions · Telegram · n8n (opcional) — [Demo](https://nativa-cafe.pages.dev) · [Código del sitio](https://github.com/williamzarza2003/nativa-cafe) · [Flujo de n8n](https://github.com/williamzarza2003/reservas-n8n)
 
 ### DEVSPACE · dashboard de tecnologías
 
-[![Dashboard de DEVSPACE con resumen y distribución por categorías](https://raw.githubusercontent.com/williamzarza2003/devspace/main/docs/screenshots/dashboard.png)](https://devspace-mu.vercel.app)
+[![Dashboard de DEVSPACE con resumen y distribución por categorías](https://raw.githubusercontent.com/williamzarza2003/devspace/main/docs/screenshots/dashboard.png)](https://devspace-william.pages.dev)
 
 Panel para registrar las tecnologías que uso y estudio, con búsqueda, filtros, estadísticas e importación y exportación en JSON validadas. Con pruebas unitarias.
 
-React · TypeScript · Vitest — [Demo](https://devspace-mu.vercel.app) · [Código](https://github.com/williamzarza2003/devspace)
+React · TypeScript · Vitest — [Demo](https://devspace-william.pages.dev) · [Código](https://github.com/williamzarza2003/devspace)
